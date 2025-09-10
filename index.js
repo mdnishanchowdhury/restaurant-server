@@ -138,8 +138,7 @@ async function run() {
             const result = await menuCollection.insertOne(item);
             res.send(result);
         })
-
-        //review data read
+        //review data read data
         app.get('/reviews', async (req, res) => {
             const result = await reviewsCollection.find().toArray()
             res.send(result);
